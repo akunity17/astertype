@@ -1,0 +1,13 @@
+@charset "utf-8";
+/* Astertype - FAQ page only. Loaded after site.css. */
+
+/* Hero title box: 638px ("Got questions? We've / got answers") */
+@media (min-width: 75em) { .hero__title { justify-self: end; max-width: 39.875rem; } }   /* 638: "Got questions? We've / got answers" */
+
+/* Section titles: no fixed width/height on this page */
+@media (min-width: 48em) { .section__title { max-width: none; } }
+@media (min-width: 75em) {
+  .section__title,
+  .section--side .section__title,
+  .section--stack .section__title { height: auto; }
+}
