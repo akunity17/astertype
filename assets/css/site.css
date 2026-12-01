@@ -787,6 +787,7 @@ html.menu-open { overflow: hidden; }
   transition: filter .2s ease;
 }
 .pill:hover { filter: brightness(1.15); }
+@media (max-width: 74.99875em) { .pill { font-weight: 600; } }   /* "Scroll to top": a bit heavier on mobile + tablet */
 
 /* Tablet footer (60 / 193 / 458 / 590) */
 @media (min-width: 48em) {
