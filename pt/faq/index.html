@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="../../assets/fonts/SpaceGrotesk-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/InstrumentSans-VariableFont_wdth.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Browser UI colour (address bar / status bar). Same value as --black below. -->
+  <meta name="theme-color" content="#1bb566">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<title>Astertype Studio</title>
+<meta name="description" content="Respostas às perguntas mais comuns sobre trabalhar com o Astertype Studio: processo, preços, prazos, comunicação, edições impressas e envios.">
+
+<!-- Page enter: content fades in from below. The nav stays visible but locked until it ends. -->
+<script>
+  (function () {
+    var d = document.documentElement;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('is-entering');
+
+    // Preloader: only on the first page of each visit (any page); afterwards just the fade-in.
+    var first = true;
+    try { first = !sessionStorage.getItem('astertype-loaded'); sessionStorage.setItem('astertype-loaded', '1'); } catch (e) {}
+    if (first) {
+      d.classList.add('has-loader', 'is-loading');
+      window.__loaderStart = performance.now();
+      setTimeout(function () { d.classList.remove('is-loading'); }, 10000);   // failsafe if site.js never runs
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../../assets/css/site.css">
+<link rel="stylesheet" href="../../assets/css/faq.css">
+
+</head>
+<body>
+<!-- ============================== PRELOADER (first page of each visit) ============================== -->
+<div id="preloader" aria-hidden="true">
+  <div class="scene">
+    <div class="extrude">
+      <svg viewBox="0 0 290 290" focusable="false"><polygon fill="#e8e8e8" points="176.43 160.22 207.97 153.76 272.47 140.48 255.35 81.26 194.32 109.13 165.03 122.52 168.47 90.49 175.38 21.59 114.74 21.59 122.35 91.26 126.07 123.71 34.61 81.31 17.53 140.43 82.79 153.7 114.71 160.21 92.61 184.15 49.83 230.49 98.87 264.41 146 181.95 161.82 210.23 192 264.07 240.22 230.38 198.12 184.06 176.43 160.22"/></svg>
+    </div>
+  </div>
+</div>
+
+<div class="glow" aria-hidden="true"></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav" data-open="false">
+  <!-- Mobile menu (Figma "Navigation mobile pt" · Variant2) -->
+  <div class="menu" id="menu">
+    <div class="menu__inner">
+      <nav class="menu__links" aria-label="Principal">
+        <a class="menu__link" href="../../en/info/">Info</a>
+        <a class="menu__link" href="/index">Arquivo</a>
+        <a class="menu__link" href="../../pt/contacto/">Contacto</a>
+        <a class="menu__link" href="/notes">Notas</a>
+      </nav>
+      <div class="menu__lang" aria-label="Idioma">
+        <a class="menu__pill" href="../../pt/faq/" hreflang="pt" aria-current="true">Portuguese</a>
+        <a class="menu__pill" href="../../en/faq/" hreflang="en">English</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap nav__inner">
+    <a class="nav__logo" href="/">ASTERTYPE</a>
+
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+
+    <div class="nav__panel">
+      <nav class="nav__links" aria-label="Principal">
+        <a class="nav__link" href="../../en/info/">Info</a>
+        <a class="nav__link" href="/index">Arquivo</a>
+        <a class="nav__link" href="../../pt/contacto/">Contacto</a>
+      </nav>
+      <div class="nav__lang" aria-label="Idioma"><a href="../../pt/faq/" lang="pt" aria-current="true">PT</a>   /   <a href="../../en/faq/" lang="en">EN</a></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="hero__title">Perguntas?<br>Nós temos respostas</h1>
+      <div class="hero__sub">
+        <p class="hero__lead">Algumas coisas que talvez queiras saber sobre a minha forma de trabalhar e o que podes esperar de uma colaboração</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="section section--side">
+      <h2 class="section__title">Processo &amp; Colaboração</h2>
+      <div class="section__body section__body--three">
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[01]</p>
+            <p class="item__label item__label--wrap">Como funciona o processo de trabalho?</p>
+          </header>
+          <p>Tudo começa, normalmente, com uma conversa sobre o projeto, os objectivos e a melhor solução para o que procuras. A partir daí, definimos um calendário, estabelecemos o âmbito do trabalho e damos início ao projeto.</p>
+          <p>Ao longo do processo, vamos acompanhando o desenvolvimento e partilhando progressos. O objectivo não é apenas chegar a um resultado final, mas desenvolver algo que também reflicta as tuas ideias e contributos.</p>
+        </article>
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[02]</p>
+            <p class="item__label item__label--wrap">De que informações precisas para começar?</p>
+          </header>
+          <p>Uma ideia clara do que procuras, do prazo que tens em mente e do orçamento disponível. Mesmo que sejam apenas estimativas, já ajudam.</p>
+          <p>Se tiveres referências, inspirações ou materiais existentes, podes partilhá-los também. Quanto mais contexto tiver desde o início, mais facilmente consigo preparar uma proposta adequada ao que precisas.</p>
+        </article>
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[03]</p>
+            <p class="item__label item__label--wrap">Quanto custa, normalmente,<br>um projeto?</p>
+          </header>
+          <p>Cada projeto é orçamentado individualmente, tendo em conta o âmbito, o prazo e a complexidade do trabalho.</p>
+          <p>Envia-me alguns detalhes sobre o que procuras e, a partir daí, podemos agendar uma conversa para perceber a melhor abordagem. Habitualmente, o pagamento é dividido em duas partes: 50% no início e os restantes 50% no final do projeto.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--stack">
+      <h2 class="section__title">Prazos &amp; comunicação</h2>
+      <div class="section__body section__body--two">
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[04]</p>
+            <p class="item__label item__label--wrap">Quanto tempo demora<br>um projeto?</p>
+          </header>
+          <p>Depende do projeto. Prefiro dedicar-lhe o tempo necessário em vez de apressar o processo. Cada trabalho tem as suas particularidades, por isso, definimos o calendário em conjunto antes de começar.</p>
+        </article>
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[05]</p>
+            <p class="item__label item__label--wrap">Como é feita a comunicação<br>durante um projeto?</p>
+          </header>
+          <p>A comunicação é feita sobretudo por email e chamadas, consoante o que funcionar melhor para ti. Ao longo do processo, combinamos breves pontos de situação nas etapas mais importantes, para que acompanhes o desenvolvimento sem receberes actualizações desnecessárias.</p>
+        </article>
+      </div>
+      <div class="section__aside">
+        <p>Ferramentas — O email é o meio preferencial para tudo o que precisa de ficar registado, como briefings, comentários e aprovações. Quando é mais fácil explicar algo verbalmente, podemos marcar uma chamada em vez de trocar várias mensagens.</p>
+        <p>Pontos de situação — Em vez de enviar actualizações diárias ou semanais sem necessidade, entro em contacto quando há algo para apresentar ou decidir: após uma primeira proposta, antes de avançar para a fase seguinte ou sempre que seja necessário o teu contributo. Assim, cada conversa tem um propósito e sabes sempre em que ponto está o projeto.</p>
+        <p>Fusos horários — Para projetos fora de Portugal, procuro definir desde o início horários de trabalho compatíveis. Se existir uma diferença horária significativa, dou prioridade à comunicação assíncrona, para que o desenvolvimento do projeto não dependa de estarmos online ao mesmo tempo.</p>
+      </div>
+    </section>
+
+    <section class="section section--stack section--last">
+      <h2 class="section__title">Edições impressas &amp; envios</h2>
+      <div class="section__body section__body--two">
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[06]</p>
+            <p class="item__label item__label--wrap">As impressões são edições limitadas?</p>
+          </header>
+          <p>Sim, as minhas impressões são produzidas em tiragens limitadas. Para além de tornar o processo mais fácil de gerir, gosto da ideia de associar cada peça a um momento específico. Quando uma edição esgota, não volta a estar disponível.</p>
+        </article>
+        <article class="item">
+          <header class="item__head">
+            <p class="item__index">[07]</p>
+            <p class="item__label item__label--wrap">Fazes envios internacionais?</p>
+          </header>
+          <p>Atualmente, os envios estão disponíveis para toda a Europa, através do serviço postal standard. Os prazos de entrega variam consoante o destino, mas estou a trabalhar para alargar os envios a outras regiões.</p>
+        </article>
+      </div>
+    </section>
+
+
+    <!-- ============================== VOLTAR ============================== -->
+    <div class="contact contact--bare">
+      <div class="back">
+        <a class="back__box" href="/" aria-label="De volta ao estúdio">
+          <svg viewBox="0 0 38 38" aria-hidden="true">
+            <g class="back__arrow">
+              <path d="M0 5.375H16.124M16.124 5.375L10.749 0M16.124 5.375L10.749 10.749" transform="matrix(-0.7071 0.7071 0.7071 0.7071 22.026 8.724)"/>
+            </g>
+          </svg>
+        </a>
+        <p>Tens o que precisas?<br>De volta ao estúdio.</p>
+      </div>
+    </div>
+
+    <!-- ============================== ESTADO ============================== -->
+    <div class="status">
+      <div class="status__now"><span class="status__dot" aria-hidden="true"></span><span>Estado atual: agenda aberta</span></div>
+      <div class="status__geo">Porto — <span id="porto-hh">21</span><span id="porto-colon" class="clock__colon" aria-hidden="true">:</span><span id="porto-mm">04</span>, 41.1579°N 8.6291°W</div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <ul class="footer__links footer__links--a">
+        <li><a href="../../en/info/">Info</a></li>
+        <li><a href="/index">Arquivo</a></li>
+        <li><a href="../../pt/contacto/">Contacto</a></li>
+        <li><a href="/notes">Notas</a></li>
+      </ul>
+
+      <ul class="footer__links footer__links--b">
+        <li><a href="../../pt/faq/" aria-current="page">FAQ</a></li>
+        <li><a href="../../en/terms/">Termos de Utilização</a></li>
+        <li><a href="../../pt/privacidade/">Política de Privacidade</a></li>
+      </ul>
+
+      <a class="footer__ext footer__ext--linkedin" href="#" target="_blank" rel="noopener">
+        LinkedIn
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="ext__arrow"><path d="M0 4.714H14.141M14.141 4.714L9.428 0M14.141 4.714L9.428 9.428" transform="matrix(0.7071 -0.7071 -0.7071 -0.7071 18.332 30.334)"/></g></svg>
+      </a>
+
+      <a class="footer__ext footer__ext--instagram" href="#" target="_blank" rel="noopener">
+        Instagram
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="ext__arrow"><path d="M0 4.714H14.141M14.141 4.714L9.428 0M14.141 4.714L9.428 9.428" transform="matrix(0.7071 -0.7071 -0.7071 -0.7071 18.332 30.334)"/></g></svg>
+      </a>
+
+      <p class="footer__legal">Astertype Studio © 2026. Todos os direitos reservados. Este site e os seus conteúdos são propriedade do Astertype Studio e não podem ser copiados, reproduzidos, redistribuídos ou utilizados de qualquer forma sem autorização prévia por escrito.</p>
+    </div>
+
+    <div class="footer__bottom">
+      <button class="pill" type="button" id="to-top">Voltar ao topo</button>
+      <p class="footer__address">Localizado no Porto, Portugal<br><a href="mailto:astertypestudio@gmail.com">Astertypestudio@gmail.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="../../assets/js/site.js"></script>
+</body>
+</html>
