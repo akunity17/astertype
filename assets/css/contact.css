@@ -222,6 +222,53 @@
   .formsec .back { grid-column: 1; grid-row: 3; margin-top: var(--back-mt); align-self: start; }
 }
 
+/* ---------- Required-field warning (Figma "Warning en" / "Warning pt") ----------
+   240 × 38.456 red bubble (assets/images/warning.svg) with its tail bottom-left, text in black.
+   Created by contact.js. Desktop: just above the field's underline, 130px from the field's start
+   (261px for the message, clear of its placeholder). Mobile + tablet: right-aligned in the field.
+   Default → Variant2: slides up 20px and fades in. */
+.cfield { position: relative; --warn-x: 8.125rem; }
+.cfield--msg { --warn-x: 16.3125rem; }
+.cwarn {
+  position: absolute;
+  z-index: 2;
+  left: var(--warn-x);
+  bottom: .40625rem;                    /* tail tip 6.5px above the bottom of the underline */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 15rem;
+  height: 2.4035rem;                    /* 38.456: 30px body + 8.456px tail */
+  margin: 0;
+  padding: 0 0 .5285rem;                /* text centred in the 30px body, above the tail */
+  background: url("../images/warning.svg") no-repeat 0 0 / 100% 100%;
+  color: var(--black);
+  font-size: var(--h4-size);
+  line-height: var(--h4-lh);
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(1.25rem);
+  transition:
+    opacity .3s cubic-bezier(0, 0, .58, 1),
+    transform .3s cubic-bezier(0, 0, .58, 1),
+    visibility 0s linear .3s;
+}
+.cwarn.is-on {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  transition:
+    opacity .3s cubic-bezier(0, 0, .58, 1),
+    transform .3s cubic-bezier(0, 0, .58, 1),
+    visibility 0s;
+}
+@media (max-width: 74.99875em) {
+  .cwarn { left: auto; right: 0; }      /* narrower column: keep the bubble inside the field */
+}
+
 /* cursors for the new controls (same variables as the rest of the site) */
 @media (hover: hover) and (pointer: fine) {
   .cfield__input { cursor: var(--cursor-text); }

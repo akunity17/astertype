@@ -671,10 +671,6 @@ html.menu-open { overflow: hidden; }
   100% { transform: translate(0, 0); }
 }
 
-@media (max-width: 47.99875em) {
-  .contact__text { max-width: 15.4375rem; }
-}
-
 @media (min-width: 48em) {
   .contact {
     display: grid;
