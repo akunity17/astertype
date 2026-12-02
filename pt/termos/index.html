@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="../../assets/fonts/SpaceGrotesk-VariableFont_wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/InstrumentSans-VariableFont_wdth.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Browser UI colour (address bar / status bar). Same value as --black below. -->
+  <meta name="theme-color" content="#1bb566">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<title>Astertype Studio</title>
+<meta name="description" content="Os termos de cada projeto do Astertype Studio: serviços de design, propriedade intelectual, edições impressas e encomendas físicas, e utilização deste website.">
+
+
+<!-- Page enter: content fades in from below. The nav stays visible but locked until it ends. -->
+<script>
+  (function () {
+    var d = document.documentElement;
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.scrollTo(0, 0);
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('is-entering');
+
+    // Preloader: only on the first page of each visit (any page); afterwards just the fade-in.
+    var first = true;
+    try { first = !sessionStorage.getItem('astertype-loaded'); sessionStorage.setItem('astertype-loaded', '1'); } catch (e) {}
+    if (first) {
+      d.classList.add('has-loader', 'is-loading');
+      window.__loaderStart = performance.now();
+      setTimeout(function () { d.classList.remove('is-loading'); }, 10000);   // failsafe if site.js never runs
+    }
+  })();
+</script>
+
+<link rel="stylesheet" href="../../assets/css/site.css">
+
+</head>
+<body>
+<!-- ============================== PRELOADER (first page of each visit) ============================== -->
+<div id="preloader" aria-hidden="true">
+  <div class="scene">
+    <div class="extrude">
+      <svg viewBox="0 0 290 290" focusable="false"><polygon fill="#e8e8e8" points="176.43 160.22 207.97 153.76 272.47 140.48 255.35 81.26 194.32 109.13 165.03 122.52 168.47 90.49 175.38 21.59 114.74 21.59 122.35 91.26 126.07 123.71 34.61 81.31 17.53 140.43 82.79 153.7 114.71 160.21 92.61 184.15 49.83 230.49 98.87 264.41 146 181.95 161.82 210.23 192 264.07 240.22 230.38 198.12 184.06 176.43 160.22"/></svg>
+    </div>
+  </div>
+</div>
+
+<div class="glow" aria-hidden="true"></div>
+
+<!-- ============================== NAV ============================== -->
+<header class="nav" id="nav" data-open="false">
+  <!-- Mobile menu (Figma "Navigation mobile pt" · Variant2) -->
+  <div class="menu" id="menu">
+    <div class="menu__inner">
+      <nav class="menu__links" aria-label="Principal">
+        <a class="menu__link" href="../../en/info/">Info</a>
+        <a class="menu__link" href="/index">Arquivo</a>
+        <a class="menu__link" href="../../pt/contacto/">Contacto</a>
+        <a class="menu__link" href="/notes">Notas</a>
+      </nav>
+      <div class="menu__lang" aria-label="Idioma">
+        <a class="menu__pill" href="../../pt/termos/" hreflang="pt" aria-current="true">Português</a>
+        <a class="menu__pill" href="../../en/terms/" hreflang="en">Inglês</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap nav__inner">
+    <a class="nav__logo" href="/">ASTERTYPE</a>
+
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+
+    <div class="nav__panel">
+      <nav class="nav__links" aria-label="Principal">
+        <a class="nav__link" href="../../en/info/">Info</a>
+        <a class="nav__link" href="/index">Arquivo</a>
+        <a class="nav__link" href="../../pt/contacto/">Contacto</a>
+      </nav>
+      <div class="nav__lang" aria-label="Idioma"><a href="../../pt/termos/" lang="pt" aria-current="true">PT</a>   /   <a href="../../en/terms/" lang="en">EN</a></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============================== HERO ============================== -->
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="hero__title">Tudo com os<br>pontos nos “i”s</h1>
+      <div class="hero__sub">
+        <p class="hero__lead">Trabalhar em conjunto começa com um briefing e, eventualmente, com um acordo. Estes são os termos que regem cada projecto.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <!-- ============================== [01] ============================== -->
+    <section class="note">
+      <p class="note__index">[01]</p>
+      <p class="note__label">Vale apena leres</p>
+      <div class="note__text">
+        <p>Os presentes Termos e Condições regulam a utilização deste website e de quaisquer produtos ou serviços adquiridos ou encomendados através do mesmo. Ao navegar neste website, efectuar uma encomenda ou contratar serviços de design, o utilizador concorda com os termos abaixo descritos.</p>
+      </div>
+    </section>
+
+    <!-- ============================== SERVIÇOS DE DESIGN ============================== -->
+    <section class="section section--stack">
+      <h2 class="section__title">Serviços de Design</h2>
+      <div class="section__body section__body--split">
+        <header class="item__head">
+          <p class="item__index">[02]</p>
+          <p class="item__label item__label--wrap">Como funciona um projecto, o que está incluído e o que acontece se os planos mudarem</p>
+        </header>
+        <article class="item">
+            <p>Um projecto tem início assim que o briefing é aprovado e, quando aplicável, o depósito inicial é recebido. Antes do início do projecto, o âmbito do trabalho, os entregáveis, o número de rondas de revisão e o prazo previsto são definidos numa proposta ou num acordo escrito.</p>
+            <p>Quaisquer revisões adicionais, trabalhos extra ou alterações ao âmbito acordado poderão implicar custos adicionais. Os ficheiros finais e os materiais entregues só serão disponibilizados após a recepção do pagamento integral.</p>
+        </article>
+        <article class="item">
+            <p>Caso um projecto seja cancelado após o início dos trabalhos, serão cobradas taxas proporcionais ao trabalho realizado até à data do cancelamento.</p>
+            <p>Salvo acordo escrito em contrário antes do início do projecto, os trabalhos concluídos poderão ser utilizados pelo Astertype para fins de portefólio, website, redes sociais e outras actividades de autopromoção.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== PROPRIEDADE INTELECTUAL ============================== -->
+    <section class="section section--stack">
+      <h2 class="section__title">Propriedade Intelectual</h2>
+      <div class="section__body section__body--split">
+        <header class="item__head">
+          <p class="item__index">[03]</p>
+          <p class="item__label item__label--wrap">Quem detém os direitos sobre o trabalho após<br>a sua entrega</p>
+        </header>
+        <article class="item">
+            <p>Todo o conteúdo apresentado neste website, incluindo, entre outros, tipografias, layouts, fotografias, grafismos e conteúdos escritos, permanece propriedade intelectual do Astertype Studio, salvo indicação expressa em contrário, não podendo ser reproduzido, distribuído ou utilizado sem autorização prévia por escrito.</p>
+            <p>Após a recepção do pagamento integral, os clientes recebem os direitos de utilização dos ficheiros finais, conforme especificado na proposta ou no acordo do respectivo projecto. Salvo indicação expressa em contrário, a entrega dos ficheiros finais não inclui ficheiros de origem ou de trabalho, como ficheiros .psd, .ai, .indd ou outros ficheiros editáveis do projecto.</p>
+        </article>
+        <article class="item">
+            <p>O Astertype Studio mantém a propriedade de todos os ficheiros de origem, conceitos preliminares, trabalhos não seleccionados e outros materiais produzidos durante o processo de design. Estes ficheiros poderão ser disponibilizados mediante acordo prévio e poderão estar sujeitos a um custo adicional. A transferência de ficheiros de origem não inclui automaticamente licenças de utilização de materiais de terceiros, incluindo fontes, imagens de arquivo, plugins ou outros materiais licenciados externamente.</p>
+            <p>Quaisquer tipografias, templates, sistemas de design ou outros materiais proprietários desenvolvidos pelo Astertype Studio permanecem propriedade intelectual do estúdio, salvo se a sua transferência de direitos tiver sido expressamente acordada por escrito e incluída no âmbito do projecto.</p>
+            <p>Os clientes são responsáveis por garantir que todos os materiais fornecidos, incluindo texto, imagens, logótipos e outros conteúdos, são utilizados legalmente e não infringem direitos de propriedade intelectual ou outros direitos de terceiros.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== EDIÇÕES IMPRESSAS & ENCOMENDAS ============================== -->
+    <section class="section section--stack">
+      <h2 class="section__title section__title--wrap">Edições impressas &amp; encomendas físicos</h2>
+      <div class="section__body section__body--split">
+        <header class="item__head">
+          <p class="item__index">[04]</p>
+          <p class="item__label item__label--wrap">Preços, prazos de produção e o que acontece se algo chegar danificado</p>
+        </header>
+        <article class="item">
+            <p>Todos os preços apresentados no website são indicados em euros e incluem IVA, quando aplicável. Uma encomenda só é considerada confirmada após a recepção do pagamento integral, salvo acordo escrito em contrário.</p>
+            <p>Os prazos de produção e entrega são estimativas e podem variar consoante a dimensão e a natureza da encomenda, os requisitos de produção e o destino. O prazo estimado será comunicado no momento da encomenda. Após a expedição, o Astertype Studio não se responsabiliza por atrasos causados pela transportadora, embora sejam tomadas todas as medidas razoáveis para acompanhar o envio. Os custos de envio não são reembolsáveis quando os atrasos são da responsabilidade da transportadora.</p>
+        </article>
+        <article class="item">
+            <p>Devido à natureza dos produtos impressos e físicos, pequenas variações de cor, textura do papel, dimensões, acabamento ou outras características poderão ocorrer entre as pré-visualizações digitais e o produto final. Estas variações não constituem necessariamente um defeito.</p>
+            <p>Se uma encomenda chegar danificada ou apresentar um defeito de fabrico, o cliente deverá contactar o Astertype Studio no prazo de 10 dias após a entrega e apresentar provas fotográficas dos danos ou defeitos. Caso estes sejam confirmados, o Astertype Studio poderá, à sua discrição e quando adequado, propor a substituição do produto ou a emissão de um reembolso ou outra solução apropriada, em conformidade com a legislação aplicável em matéria de defesa do consumidor.</p>
+            <p>Os produtos personalizados ou produzidos por encomenda não podem ser cancelados nem devolvidos após o início da produção, excepto quando o produto apresente defeitos, esteja danificado ou quando a legislação aplicável preveja outra solução.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== TERMOS DE UTILIZAÇÃO & CONDIÇÕES GERAIS ============================== -->
+    <section class="section section--stack section--last">
+      <h2 class="section__title section__title--wrap">Termos de Utilização &amp; Condições Gerais</h2>
+      <div class="section__body section__body--split">
+        <header class="item__head">
+          <p class="item__index">[05]</p>
+          <p class="item__label item__label--wrap">Regras de utilização do site e alterações<br>aos termos.</p>
+        </header>
+        <article class="item">
+            <p>Este website e os respectivos conteúdos são disponibilizados «tal como estão» e «conforme disponíveis». Embora procuremos garantir a exactidão, acessibilidade e funcionamento do website, não garantimos que este esteja sempre disponível, ininterruptamente ou isento de erros.</p>
+            <p>Os utilizadores não devem utilizar este website de forma a danificar, perturbar, sobrecarregar ou interferir com o seu funcionamento, disponibilidade ou segurança, nem prejudicar o acesso de terceiros ao mesmo.</p>
+        </article>
+        <article class="item">
+            <p>O Astertype Studio reserva-se o direito de atualizar ou alterar os presentes Termos a qualquer momento. Quaisquer alterações entrarão em vigor após a sua publicação neste website. A continuação da utilização do website após essas alterações constitui aceitação dos Termos revistos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACTO / VOLTAR ============================== -->
+    <div class="contact">
+      <p class="contact__text">Para qualquer questão relacionada, entra em contacto através da <a href="../../pt/contacto/">página de Contacto</a> ou via e-mail para <a class="link-strong" href="mailto:astertypestudio@gmail.com">astertypestudio@gmail.com</a>.</p>
+
+      <div class="back">
+        <a class="back__box" href="/" aria-label="De volta ao estúdio">
+          <svg viewBox="0 0 38 38" aria-hidden="true">
+            <g class="back__arrow">
+              <path d="M0 5.375H16.124M10.749 0L16.124 5.375L10.749 10.749" transform="matrix(-0.7071 0.7071 0.7071 0.7071 22.026 8.724)"/>
+            </g>
+          </svg>
+        </a>
+        <p>Tens o que precisas?<br>De volta ao estúdio.</p>
+      </div>
+    </div>
+
+    <!-- ============================== ESTADO ============================== -->
+    <div class="status">
+      <div class="status__now"><span class="status__dot" aria-hidden="true"></span><span>Estado atual: agenda aberta</span></div>
+      <div class="status__geo">Porto — <span id="porto-hh">21</span><span id="porto-colon" class="clock__colon" aria-hidden="true">:</span><span id="porto-mm">04</span>, 41.1579°N 8.6291°W</div>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <ul class="footer__links footer__links--a">
+        <li><a href="../../en/info/">Info</a></li>
+        <li><a href="/index">Arquivo</a></li>
+        <li><a href="../../pt/contacto/">Contacto</a></li>
+        <li><a href="/notes">Notas</a></li>
+      </ul>
+
+      <ul class="footer__links footer__links--b">
+        <li><a href="../../pt/faq/">FAQ</a></li>
+        <li><a href="../../pt/termos/" aria-current="page">Termos de Utilização</a></li>
+        <li><a href="../../pt/privacidade/">Política de Privacidade</a></li>
+      </ul>
+
+      <a class="footer__ext footer__ext--linkedin" href="#" target="_blank" rel="noopener">
+        LinkedIn
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="ext__arrow"><path d="M0 4.714H14.141M9.428 0L14.141 4.714L9.428 9.428" transform="matrix(0.7071 -0.7071 -0.7071 -0.7071 18.332 30.334)"/></g></svg>
+      </a>
+
+      <a class="footer__ext footer__ext--instagram" href="#" target="_blank" rel="noopener">
+        Instagram
+        <svg viewBox="0 0 40 40" aria-hidden="true"><g class="ext__arrow"><path d="M0 4.714H14.141M9.428 0L14.141 4.714L9.428 9.428" transform="matrix(0.7071 -0.7071 -0.7071 -0.7071 18.332 30.334)"/></g></svg>
+      </a>
+
+      <p class="footer__legal">Astertype Studio © 2026. Todos os direitos reservados. Este site e os seus conteúdos são propriedade do Astertype Studio e não podem ser copiados, reproduzidos, redistribuídos ou utilizados de qualquer forma sem autorização prévia por escrito.</p>
+    </div>
+
+    <div class="footer__bottom">
+      <button class="pill" type="button" id="to-top">Voltar ao topo</button>
+      <p class="footer__address">Localizado no Porto, Portugal<br><a href="mailto:astertypestudio@gmail.com">Astertypestudio@gmail.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script src="../../assets/js/site.js"></script>
+</body>
+</html>
